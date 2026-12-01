@@ -30,7 +30,7 @@ graph TD
 
 ## 2. Step-by-Step: Obtaining Your Keys from the Portal
 
-1. Log in to your account at [Ideabiz Portal](https://www.ideabiz.lk).
+1. Log in to your account at [Ideabiz Portal](https://ideabiz.lk/store/).
 2. Navigate to **My Subscriptions**.
 3. Select your registered application from the **Application with Subscription** dropdown menu.
 4. Under the **Keys - Production** tab:
