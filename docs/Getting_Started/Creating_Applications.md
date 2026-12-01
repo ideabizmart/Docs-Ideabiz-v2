@@ -19,8 +19,7 @@ In order to create an application, first you should [Sign Up](https://www.ideabi
  * Now Your Application has been sent for Admin's Approval (This may take minimum 24h)
 
 
- * Your Approved Application and relevant transaction **tiers** can be viewed [here](https://www.ideabiz.lk/store/site/pages/applications.jag)
-
+ * Your Approved Application and relevant transaction **tiers** can be viewed [here](https://ideabiz.lk/store/site/pages/applications.jag)
 
 
 
