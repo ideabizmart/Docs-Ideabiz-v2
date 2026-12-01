@@ -1,6 +1,6 @@
 ﻿# Creating Applications
 
-In order to create an application, first you should [Sign Up](https://www.ideabiz.lk/store/site/pages/sign-up.jag?) for an Ideabiz account.
+In order to create an application, first you should [Sign Up](https://www.ideabiz.lk/store/site/pages/sign-up.jag) for an Ideabiz account.
 
 
 * Click on **My Application**
