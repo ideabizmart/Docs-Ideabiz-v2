@@ -64,7 +64,13 @@ nav:
       - "Admin Api": Go_Live/Admin_API.md
 
 
-  - Consent: Consent/index.md
+    - Consent:
+      - Overview: Consent/index.md
+      - MSISDN Detect: Consent/msisdn-detect/index.md
+      - Consent V2: Consent/consent-v2/index.md
+      - TM Forum (TMF): Consent/tmf.md
+      - Manager Portal: Consent/manager-portal/index.md
+      - Selfcare Portal: Consent/selfcare/index.md
       
   - Tips:
       - "Error Codes": Tips/error_codes.md
