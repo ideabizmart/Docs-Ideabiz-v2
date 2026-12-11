@@ -96,6 +96,8 @@ theme:
     - navigation.tabs.sticky # Keeps top menu visible on scroll
     - navigation.sections    # Groups items into collapsible sections in the sidebar
     - navigation.expand      # Expands sidebar sections by default
+    - navigation.sections
+    - navigation.indexes
   icon:
     repo: fontawesome/brands/github
   palette: 
