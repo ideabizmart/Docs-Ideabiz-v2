@@ -1,0 +1,83 @@
+# HE Platform Documentation
+
+> Documentation for the HE platform. Integrate MSISDN Detect (header enrichment) and Consent v2 (consent journeys) into your web apps, run your journeys in the manager portal, and manage your own consents on the self-care portal.
+
+Public documentation of the HE platform from IdeaBiz (Dialog Axiata PLC, Sri Lanka): developer documentation for MSISDN Detect and Consent v2, the manager portal user guide for business teams, and the self-care portal user guide for customers.
+
+Contact: support@ideabiz.lk, +94 767 222 161, Monday to Friday 08:30-17:00 Sri Lanka time  
+Every page in full: https://docs.ideabiz.lk/consent/llms-full.txt
+
+## Home
+
+- [Home](https://docs.ideabiz.lk/consent/): This site is for developers who integrate their web apps with the HE platform, for the business teams who run their journeys in the manager portal, and for customers who manage their own consents.
+
+## 1. MSISDN Detect
+
+- [Overview](https://docs.ideabiz.lk/consent/msisdn-detect/): MSISDN Detect identifies a mobile subscriber's phone number (MSISDN) when they open your web page over their mobile data connection.
+- [How detection works](https://docs.ideabiz.lk/consent/msisdn-detect/how-it-works/): When a customer browses over mobile data, the mobile network adds their subscriber number to the HTTP request as an encrypted header.
+- [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/): Redirect the customer's browser (a normal top-level navigation, not an XHR or server-side fetch) to:
+- [Response and MSISDN formats (ATEL/STEL/ETEL)](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/): Call the status API with the uniqueref from your callback (see Entry point and request parameters).
+- [Number format choice](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/): The format of the number you receive is set per application.
+- [Detection methods](https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/): Your application is configured with an ordered list of detection methods.
+- [Referral URL allowlisting](https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/): You can restrict which websites are allowed to start a detection for your application.
+- [Other configurable behavior](https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/): Besides number format, detection methods and the referral allowlist, these settings are available per application.
+- [Notifications and callbacks](https://docs.ideabiz.lk/consent/msisdn-detect/notifications/): You can learn the outcome of a detection through three channels.
+- [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/): Errors appear in three places: the browser (while the customer is in the flow), the redirect to your callback, and the status API.
+
+## 2. Consent v2
+
+- [Overview](https://docs.ideabiz.lk/consent/consent-v2/): Consent v2 is a configurable journey service for your app.
+- [How it works](https://docs.ideabiz.lk/consent/consent-v2/how-it-works/): You send the customer to one URL. We run whatever journey your app is configured for, and return the customer to you with a reference.
+- [Entry URL](https://docs.ideabiz.lk/consent/consent-v2/entry-url/): There are five ways in. Pick whichever suits your stack. The journey is identical once started.
+- [Request parameters](https://docs.ideabiz.lk/consent/consent-v2/request-parameters/): Add these to your offer URL. Anything not listed here is passed through (see the last row).
+- [OAuth2 integration](https://docs.ideabiz.lk/consent/consent-v2/oauth2/): /v2/authorize is a standard authorization-code endpoint.
+- [Return to your site](https://docs.ideabiz.lk/consent/consent-v2/return-to-your-site/): When the journey ends, the customer is redirected to your registered callback URL:
+- [Notifications (Native and TMF)](https://docs.ideabiz.lk/consent/consent-v2/notifications/): When the journey reaches a terminal state, we POST the collected data to the endpoint(s) configured for your app.
+- [Lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/): The authoritative check. Query by your reference or ours, in either the native or the TMF format.
+- [Eligibility token](https://docs.ideabiz.lk/consent/consent-v2/entry-token/): A journey can be set to start only with a one-time token.
+- [Billing, limits and usage reports](https://docs.ideabiz.lk/consent/consent-v2/billing/): Each Consent v2 app is on a pack, billed by month.
+- [Code examples](https://docs.ideabiz.lk/consent/consent-v2/code-examples/): Each example covers the same three parts: send the customer, receive the notification, and confirm server-side.
+- [Onboarding checklist](https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/): Work through this list with your onboarding contact.
+- [Troubleshooting](https://docs.ideabiz.lk/consent/consent-v2/troubleshooting/): If you still need help, send your onboarding contact the extref, your ref, the time of the attempt and the code you received.
+- [Overview](https://docs.ideabiz.lk/consent/consent-v2/customization/): Consent v2 is configured, not coded. You describe the journey you want, and we run it. You apply the settings yourself in the manager portal (see the manager portal user guide), or your onboarding contact does. Everything on this page...
+- [Custom fields](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/): Beyond the customer's number and consent, a journey can collect extra details.
+- [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/): Two ways to give a customer a link that already carries choices.
+- [Branding and theming](https://docs.ideabiz.lk/consent/consent-v2/customization/branding-theming/): Each journey has its own look. You customize colors and logo in the manager portal (Branding, wording and languages), or supply the artwork during onboarding.
+- [Multiple forms and show-rules](https://docs.ideabiz.lk/consent/consent-v2/customization/forms-show-rules/): The form page can hold more than one form, shown one after another like a wizard.
+- [Languages](https://docs.ideabiz.lk/consent/consent-v2/customization/languages/): Three parties have a say in the page language, so the order is explicit.
+- [Subscription and payment options](https://docs.ideabiz.lk/consent/consent-v2/customization/subscription-payment/): A journey can end in a consent record only, a new subscription, or a one-time charge.
+- [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/): Two ways to extend a subscription offer: add-ons the customer can tick, and pack codes that preselect a subscription, add-ons, or both.
+- [Authentication (number and sign-in)](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/): Your journey can identify the customer in two ways.
+- [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/): A step lets a customer identify themselves with an account, after their mobile number.
+- [Shared core app and multiple journeys](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/): One vendor account can run several branded consent journeys that share one underlying registration.
+- [Open times, result page and QR](https://docs.ideabiz.lk/consent/consent-v2/customization/open-times-result-page/): These journey settings suit a form you share on a poster, a stand or a printed QR, such as an event registration.
+- [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/): The status and error codes you or your customers can see in the redirect, the notification, the lookup API and the journey pages.
+
+## Home
+
+- [3. TM Forum (TMF) reference](https://docs.ideabiz.lk/consent/tmf/): Which of our APIs are TMF-ready, and which TM Forum Open API each one follows.
+
+## 4. Manager portal user guide
+
+- [Overview and sign-in](https://docs.ideabiz.lk/consent/manager-portal/): The Consent Manager is the portal where a business builds and runs its Consent v2 journeys.
+- [Create and launch a journey](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/): A journey is created switched off. You set it up step by step in the setup wizard, check it, and then launch it. Until you launch, its link tells customers it is not available.
+- [Journey settings, stage by stage](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/): The Journey setup menu and the setup wizard list a journey's settings in the order a customer meets them.
+- [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/): Forms collect what you need from a customer: text, choices, photos, documents, signatures, voice, scanned codes, locations and more.
+- [Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/): How to collect photos, ID cards, PDFs and other documents in a journey, check them, read details from them with AI, and get them to where you need them.
+- [Links, QR codes and pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/): Every journey has one public link and a QR code.
+- [Branding, wording and languages](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/): How your journey looks, what it says, in which languages, and how it appears when the link is shared.
+- [Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/): When a customer finishes a journey, the result can be sent to the places you choose, and you can watch the answers come in on a results screen.
+- [Activity and reports](https://docs.ideabiz.lk/consent/manager-portal/activity-and-reports/): What your customers did: every journey, every code sent, every payment and every subscription.
+- [Payments and AI](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/): Open Payment methods (Confirm / Subscribe stage), also called App payment config.
+- [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/): You see a business's billing only where your role allows it: Owner, Manager or Finance.
+- [Mobile view](https://docs.ideabiz.lk/consent/manager-portal/mobile-view/): The Mobile view is a phone-sized version of the portal for the things you do on the move: check activity, watch results arrive, make a pre-filled link, look up a customer and unsubscribe them, and manage your team.
+- [Team, roles and approvals](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/): Open Businesses & Users (Subscriptions & billing) to share apps with your team.
+- [Troubleshooting and help](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/): These pages come from the platform itself, before the portal loads.
+
+## 5. Self-care portal user guide
+
+- [Overview](https://docs.ideabiz.lk/consent/selfcare/): The consent self-care portal is where you, the customer, see every consent and subscription you gave through IdeaBiz and Ideamart consent journeys, and change your mind at any time.
+- [Sign in](https://docs.ideabiz.lk/consent/selfcare/sign-in/): Open https://consent.ideamart.io/v2/selfcare/ and press Sign in.
+- [Your consents and subscriptions](https://docs.ideabiz.lk/consent/selfcare/consents/): Each consent is a card:
+- [Your profile, numbers and emails](https://docs.ideabiz.lk/consent/selfcare/profile/): Open the Profile tab.
+- [Messages and help](https://docs.ideabiz.lk/consent/selfcare/troubleshooting/): When an error shows a code, for example E1503, and a reference, give both to customer care.
