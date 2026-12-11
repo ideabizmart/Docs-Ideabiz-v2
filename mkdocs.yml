@@ -63,8 +63,7 @@ nav:
       - "Go Live": Go_Live/GoLive.md
       - "Admin Api": Go_Live/Admin_API.md
 
-
-    - Consent:
+  - Consent:
       - Overview: Consent/index.md
       - MSISDN Detect: Consent/msisdn-detect/index.md
       - Consent V2: Consent/consent-v2/index.md
