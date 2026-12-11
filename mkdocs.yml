@@ -64,9 +64,7 @@ nav:
       - "Admin Api": Go_Live/Admin_API.md
 
 
-  - Terms and Conditions:
-      - "About Us": Terms_and_Condition/About_Us.md
-      - "Terms and Conditions": Terms_and_Condition/tac.md
+  - Consent: Consent/index.md
       
   - Tips:
       - "Error Codes": Tips/error_codes.md
@@ -80,6 +78,11 @@ nav:
       - "FAQ": Support/FAQ.md
       - "Privacy Policy": Support/Privacy_Policy.md
 
+not_in_nav: |
+  Terms_and_Condition/About_Us.md
+  Terms_and_Condition/tac.md
+  Consent/**
+  
 theme:
   name: material
   features:
