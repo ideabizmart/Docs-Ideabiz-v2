@@ -162,6 +162,7 @@ Similar to the above method of searching a subscriber this will return the histo
   }
 }
 ```
+
 | field  |Description   | mandatory  |
 |---|---|---|
 | number  | Subscriber mobile number. Eg: 94766691500 | Mandatory  |
@@ -184,6 +185,7 @@ Similar to the above method of searching a subscriber this will return the histo
   }
 }
 ```
+
 | field  |Description   | Mandatory  |
 |---|---|---|
 | number  | Subscriber mobile number. Eg: 94777123456  | Mandatory  |
