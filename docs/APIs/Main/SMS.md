@@ -105,6 +105,7 @@ POST
 ### States of Parameters<br>
 States of the Request parameters of send service.
 <br>
+
 | **Parameter Name** | **Description** | **Type** | **Mandatory /Optional** |
 | --- | --- | --- | --- |
 | address | At least one address must be provided. In this case it is the recipients MSISDN including the "tel:" protocol identifier and the country code preceded by "+".i.e., tel:+94766691500. OneAPI also supports the Anonymous Customer Reference (ACR) if provided by the operator. (However ACR is not supported in either versions of the SMSmessaging API) . | string | Mandatory |
