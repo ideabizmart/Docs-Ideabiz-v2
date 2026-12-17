@@ -1,4 +1,4 @@
-# PIN Subscription API v2
+# Secure PIN Subscription API
 
 The PIN Subscription API allows a customer to subscribe to a service after successfully verifying an SMS PIN.
 
