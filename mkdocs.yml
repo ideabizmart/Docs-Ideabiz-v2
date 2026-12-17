@@ -14,6 +14,7 @@ nav:
             - "Balance Check API": APIs/Main/Balance_Check.md
             - "USSD API": APIs/Main/USSD.md
             - "Pin Subscription API": APIs/Main/PIN-Subscription.md
+            - "Secure Pin Subscription API": APIs/Main/Secure_Pin_Subscription.md
             - "Pin Verification API": APIs/Main/PIN-Verification.md
             - "Pin Payment API": APIs/Main/PIN-Payment.md
             - "Web Pin Subscription API": APIs/Main/Web_Subscription.md
